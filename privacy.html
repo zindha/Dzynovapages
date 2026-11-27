@@ -4,27 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policies — Dzynova</title>
+  <script src="app.js"></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="aurora-bg"><i></i><i></i><i></i></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="aurora-bg" aria-hidden="true"><i></i><i></i><i></i></div>
 
-  <nav>
+  <nav aria-label="Primary navigation">
     <div class="wrapper">
       <a href="index.html" class="brand"><i></i>dzynova<span>/</span>lab</a>
       <div class="nav-actions">
-        <ul class="navlinks">
+        <ul class="navlinks" id="primary-navigation">
           <li><a href="index.html#apps">Apps</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
-        <button class="menu-btn" aria-label="Open menu"></button>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg></button>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation"></button>
       </div>
     </div>
   </nav>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <header class="page-header">
       <div class="wrapper reveal">
         <span class="eyebrow">◈ Documentation / privacy</span>
@@ -79,6 +81,5 @@
     </div>
   </footer>
 
-  <script src="app.js"></script>
 </body>
 </html>

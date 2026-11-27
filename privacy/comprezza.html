@@ -4,27 +4,29 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — Comprezza — Dzynova</title>
+  <script src="../app.js"></script>
   <link rel="stylesheet" href="../styles.css" />
 </head>
 <body>
-  <div class="aurora-bg"><i></i><i></i><i></i></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="aurora-bg" aria-hidden="true"><i></i><i></i><i></i></div>
 
-  <nav>
+  <nav aria-label="Primary navigation">
     <div class="wrapper">
       <a href="../index.html" class="brand"><i></i>dzynova<span>/</span>lab</a>
       <div class="nav-actions">
-        <ul class="navlinks">
+        <ul class="navlinks" id="primary-navigation">
           <li><a href="../index.html#apps">Apps</a></li>
           <li><a href="../privacy.html">Privacy</a></li>
           <li><a href="../contact.html">Contact</a></li>
         </ul>
-        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
-        <button class="menu-btn" aria-label="Open menu"></button>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg></button>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation"></button>
       </div>
     </div>
   </nav>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <div class="breadcrumb"><div class="wrapper"><a href="../privacy.html">← All Privacy Policies</a></div></div>
 
     <header class="page-header">
@@ -55,10 +57,10 @@
         </aside>
 
         <article class="privacy-card reveal">
-          <h3 id="comp-1">1. Scope</h3>
+          <h2 id="comp-1">1. Scope</h2>
           <p>This privacy policy applies to <strong>Comprezza</strong>, an offline-first photo compressor and converter developed by <strong>Dzynova Technologies</strong> (package: <code>com.dzynova.comprezza</code>). All image processing occurs locally on your device — images are never uploaded to our servers or any external service.</p>
 
-          <h3 id="comp-2">2. What the App Accesses</h3>
+          <h2 id="comp-2">2. What the App Accesses</h2>
           <p>Comprezza accesses only what you explicitly allow:</p>
           <ul>
             <li><strong>Images you pick</strong> — single or batch selection via the system photo picker. You choose exactly which files to process.</li>
@@ -69,7 +71,7 @@
             <li><strong>Local history &amp; stats</strong> — a record of your recent compressions, stored entirely on-device.</li>
           </ul>
 
-          <h3 id="comp-3">3. What We Do NOT Collect</h3>
+          <h2 id="comp-3">3. What We Do NOT Collect</h2>
           <p>Comprezza is built with a privacy-first architecture. We do not collect:</p>
           <ul>
             <li>Account information (no sign-up or login required)</li>
@@ -81,14 +83,14 @@
           </ul>
           <p>We do not sell any personal information. <em>⚠️ Note: the release owner must verify this claim against the exact signed AAB before submission.</em></p>
 
-          <h3 id="comp-4">4. Sharing &amp; Exports</h3>
+          <h2 id="comp-4">4. Sharing &amp; Exports</h2>
           <ul>
             <li><strong>Share</strong> — when you share a processed image, it goes through Android's system share sheet. The receiving app has its own privacy policy — we are not responsible for how third-party apps handle shared data.</li>
             <li><strong>Save to Device</strong> — individual exports are written to <code>Pictures/Comprezza</code> via the scoped MediaStore API. Completed batches bundled as a ZIP are saved to <code>Downloads/Comprezza</code>. The files are yours to manage.</li>
             <li><strong>External links</strong> — links in Settings or About screens open in your browser or an external app, which has its own data practices.</li>
           </ul>
 
-          <h3 id="comp-5">5. Storage &amp; Retention</h3>
+          <h2 id="comp-5">5. Storage &amp; Retention</h2>
           <ul>
             <li><strong>Temp files</strong> — stored in app-private storage with automatic TTL cleanup, including after failed or cancelled operations.</li>
             <li><strong>Exports</strong> — remain on your device until you delete them. We have no access to exported files.</li>
@@ -96,7 +98,7 @@
             <li><strong>Cache &amp; data clearing</strong> — follows your device's in-app labels for storage management.</li>
           </ul>
 
-          <h3 id="comp-6">6. Choices &amp; Controls</h3>
+          <h2 id="comp-6">6. Choices &amp; Controls</h2>
           <ul>
             <li>You choose which images to process — Comprezza never accesses your gallery in the background.</li>
             <li>You can delete compression history and clear the cache from within the app at any time.</li>
@@ -104,20 +106,20 @@
             <li>Exported files are managed through your device's standard storage controls (gallery, file manager, etc.).</li>
           </ul>
 
-          <h3 id="comp-7">7. Security</h3>
+          <h2 id="comp-7">7. Security</h2>
           <p>Comprezza relies on Android's platform storage controls and managed path validation to keep your data safe. While we take reasonable precautions, no system can guarantee absolute security. We recommend keeping your device updated and verifying share recipients before sending files.</p>
 
-          <h3 id="comp-8">8. Children's Privacy</h3>
+          <h2 id="comp-8">8. Children's Privacy</h2>
           <p>Comprezza is not specifically directed at children under 13. We do not knowingly collect personal data from children. If you believe a child has provided us with personal information, please contact us immediately and we will delete it. <em>⚠️ The release owner must complete Play's target-audience and Families policy declarations before submission.</em></p>
 
-          <h3 id="comp-9">9. Changes to This Policy</h3>
+          <h2 id="comp-9">9. Changes to This Policy</h2>
           <p>We may update this policy as the product evolves, laws change, or platform requirements shift. Material revisions will include an updated effective date. Continued use of the app constitutes acceptance of the updated policy.</p>
 
-          <h3 id="comp-10">10. Contact Us</h3>
+          <h2 id="comp-10">10. Contact Us</h2>
           <p>For privacy-related questions or concerns:</p>
           <p>📧 <a href="mailto:zindhak@gmail.com">zindhak@gmail.com</a></p>
 
-          <h3 id="comp-11">11. Release Approval Record</h3>
+          <h2 id="comp-11">11. Release Approval Record</h2>
           <p>Before publishing, the following checklist must be verified:</p>
           <ul>
             <li>✅ All placeholders in this policy replaced with real values</li>
@@ -139,6 +141,5 @@
     </div>
   </footer>
 
-  <script src="../app.js"></script>
 </body>
 </html>

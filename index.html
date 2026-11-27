@@ -4,28 +4,30 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dzynova — Made to feel effortless</title>
-  <meta name="description" content="Dzynova builds focused Android apps — an EMI calculator, an offline photo compressor, and a classic game. Local-first, privacy you can read." />
+  <meta name="description" content="Dzynova builds focused Android apps — an EMI calculator, an offline photo compressor, a classic game, and a download manager. Local-first, privacy you can read." />
+  <script src="app.js"></script>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="aurora-bg"><i></i><i></i><i></i></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="aurora-bg" aria-hidden="true"><i></i><i></i><i></i></div>
 
-  <nav>
+  <nav aria-label="Primary navigation">
     <div class="wrapper">
       <a href="index.html" class="brand"><i></i>dzynova<span>/</span>lab</a>
       <div class="nav-actions">
-        <ul class="navlinks">
+        <ul class="navlinks" id="primary-navigation">
           <li><a href="#apps">Apps</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
-        <button class="theme-toggle" onclick="toggleTheme()" aria-label="Toggle theme">☾</button>
-        <button class="menu-btn" aria-label="Open menu"></button>
+        <button class="theme-toggle" type="button" aria-label="Switch to light theme"><svg class="theme-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5"/></svg><svg class="theme-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 13A9 9 0 0 1 11 3.2 9 9 0 1 0 20.8 13Z"/></svg></button>
+        <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-navigation"></button>
       </div>
     </div>
   </nav>
 
-  <main>
+  <main id="main-content" tabindex="-1">
     <header class="hero">
       <div class="wrapper hero-grid">
         <div class="reveal">
@@ -37,8 +39,8 @@
             <a class="btn ghost" href="privacy.html">Read our privacy →</a>
           </div>
           <div class="hero-stats">
-            <div class="stat"><b data-count="3">0</b><span>Active apps</span></div>
-            <div class="stat"><b data-count="100" data-suffix="%">0</b><span>On-device</span></div>
+            <div class="stat"><b data-count="4">4</b><span>Active apps</span></div>
+            <div class="stat"><b data-count="100" data-suffix="%">100%</b><span>On-device</span></div>
             <div class="stat"><b data-count="0">0</b><span>Data sold</span></div>
           </div>
         </div>
@@ -48,7 +50,7 @@
             <div class="notch"></div>
             <div class="screen">
               <div class="tag">EMI Calculator / overview</div>
-              <div class="num" data-count="24680" data-prefix="₹" data-group="1">₹0</div>
+              <div class="num" data-count="24680" data-prefix="₹" data-group="1">₹24,680</div>
               <div class="sub">estimated monthly payment</div>
               <div class="chart"><div class="area"></div><div class="line"></div></div>
               <div class="rows">
@@ -65,6 +67,7 @@
               <div class="term-row"><span class="k">emi-calculator</span><span class="v ok">● stable</span></div>
               <div class="term-row"><span class="k">comprezza</span><span class="v ok">● offline</span></div>
               <div class="term-row"><span class="k">tic-tac-toe</span><span class="v ok">● playable</span></div>
+              <div class="term-row"><span class="k">netfusion</span><span class="v ok">● local</span></div>
               <div class="term-row"><span class="k">data.leaving.device</span><span class="v">none<span class="cursor"></span></span></div>
             </div>
           </div>
@@ -77,7 +80,7 @@
         <div class="block-head reveal">
           <div>
             <span class="section-label">Product surfaces / preview</span>
-            <h2>Three tools, one standard.</h2>
+            <h2>Four tools, one standard.</h2>
           </div>
           <p>Focused utilities with glass surfaces, live status, and privacy you can actually read.</p>
         </div>
@@ -87,28 +90,28 @@
             <div class="aicon">₹</div>
             <h3>EMI Calculator</h3>
             <p>Numbers that make the next step obvious.</p>
-            <div class="meta"><span>Android 5.0+</span><a href="privacy/emi-calculator.html">Privacy ↗</a></div>
+            <div class="meta"><span>Android 5.0+</span><a href="privacy/emi-calculator.html" aria-label="EMI Calculator privacy policy">Privacy ↗</a></div>
           </article>
           <article class="card reveal">
             <div class="idx">/ 02</div>
             <div class="aicon">IMG</div>
             <h3>Comprezza</h3>
             <p>Image tools with a lighter footprint.</p>
-            <div class="meta"><span>Android 10+</span><a href="privacy/comprezza.html">Privacy ↗</a></div>
+            <div class="meta"><span>Android 10+</span><a href="privacy/comprezza.html" aria-label="Comprezza privacy policy">Privacy ↗</a></div>
           </article>
           <article class="card reveal">
             <div class="idx">/ 03</div>
             <div class="aicon">XO</div>
             <h3>Tic Tac Toe</h3>
             <p>A tiny game with enough character.</p>
-            <div class="meta"><span>Android 5.0+</span><a href="privacy/tic-tac-toe.html">Privacy ↗</a></div>
+            <div class="meta"><span>Android 5.0+</span><a href="privacy/tic-tac-toe.html" aria-label="Tic Tac Toe privacy policy">Privacy ↗</a></div>
           </article>
           <article class="card reveal">
             <div class="idx">/ 04</div>
             <div class="aicon">↓</div>
             <h3>NetFusion</h3>
             <p>Bonded download manager. Faster downloads, no accounts, no tracking.</p>
-            <div class="meta"><span>Android 8.0+</span><a href="privacy/netfusion.html">Privacy ↗</a></div>
+            <div class="meta"><span>Android 8.0+</span><a href="privacy/netfusion.html" aria-label="NetFusion privacy policy">Privacy ↗</a></div>
           </article>
         </div>
       </div>
@@ -160,6 +163,5 @@
     </div>
   </footer>
 
-  <script src="app.js"></script>
 </body>
 </html>
