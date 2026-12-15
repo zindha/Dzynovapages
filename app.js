@@ -89,7 +89,7 @@
       }
     });
 
-    var reveals = document.querySelectorAll('.hero .reveal');
+    var reveals = document.querySelectorAll('.reveal');
     if ('IntersectionObserver' in window && !reducedMotion.matches) {
       var ro = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
